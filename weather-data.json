@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T04:15:34.616783+00:00",
-  "lastAttemptAt": "2026-12-10T04:15:34.616783+00:00",
+  "generatedAt": "2026-12-10T19:53:01.072859+00:00",
+  "lastAttemptAt": "2026-12-10T19:53:01.072859+00:00",
   "status": "ok",
   "locations": {
     "okmulgee, ok": {
@@ -12,10 +12,10 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-09T22:00:00-06:00",
-        "endTime": "2026-12-09T23:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 43,
+        "startTime": "2026-12-10T13:00:00-06:00",
+        "endTime": "2026-12-10T14:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 54,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
@@ -24,42 +24,23 @@
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 0
+          "value": -0.5555555555555556
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 65
+          "value": 41
         },
-        "windSpeed": "5 mph",
-        "windDirection": "W",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
-        "shortForecast": "Clear",
+        "windSpeed": "10 mph",
+        "windDirection": "NW",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
         "detailedForecast": ""
       },
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-09T22:00:00-06:00",
-          "endTime": "2026-12-10T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 39,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 to 10 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 39. West wind 5 to 10 mph."
-        },
-        {
-          "number": 2,
-          "name": "Thursday",
-          "startTime": "2026-12-10T06:00:00-06:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-10T13:00:00-06:00",
           "endTime": "2026-12-10T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 56,
@@ -76,12 +57,12 @@
           "detailedForecast": "Sunny. High near 56, with temperatures falling to around 52 in the afternoon. Northwest wind 5 to 10 mph, with gusts as high as 20 mph."
         },
         {
-          "number": 3,
-          "name": "Thursday Night",
+          "number": 2,
+          "name": "Tonight",
           "startTime": "2026-12-10T18:00:00-06:00",
           "endTime": "2026-12-11T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 35,
+          "temperature": 37,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
@@ -92,10 +73,10 @@
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 35. Southwest wind 0 to 5 mph."
+          "detailedForecast": "Clear, with a low around 37. Southwest wind 0 to 5 mph."
         },
         {
-          "number": 4,
+          "number": 3,
           "name": "Friday",
           "startTime": "2026-12-11T06:00:00-06:00",
           "endTime": "2026-12-11T18:00:00-06:00",
@@ -111,29 +92,29 @@
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 64, with temperatures falling to around 60 in the afternoon. South wind 5 to 15 mph, with gusts as high as 30 mph."
+          "detailedForecast": "Sunny, with a high near 64. South wind 5 to 15 mph, with gusts as high as 30 mph."
         },
         {
-          "number": 5,
+          "number": 4,
           "name": "Friday Night",
           "startTime": "2026-12-11T18:00:00-06:00",
           "endTime": "2026-12-12T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 47,
+          "temperature": 50,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 2
+            "value": 0
           },
           "windSpeed": "15 mph",
           "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 47. South wind around 15 mph, with gusts as high as 30 mph."
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 50. South wind around 15 mph, with gusts as high as 30 mph."
         },
         {
-          "number": 6,
+          "number": 5,
           "name": "Saturday",
           "startTime": "2026-12-12T06:00:00-06:00",
           "endTime": "2026-12-12T18:00:00-06:00",
@@ -143,54 +124,54 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 0
+            "value": 17
           },
           "windSpeed": "10 to 20 mph",
           "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-          "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny. High near 64, with temperatures falling to around 55 in the afternoon. Southwest wind 10 to 20 mph, with gusts as high as 30 mph."
+          "icon": "https://api.weather.gov/icons/land/day/bkn/rain_showers,20?size=medium",
+          "shortForecast": "Partly Sunny then Slight Chance Rain Showers",
+          "detailedForecast": "A slight chance of rain showers after noon. Partly sunny. High near 64, with temperatures falling to around 58 in the afternoon. Southwest wind 10 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 20%."
         },
         {
-          "number": 7,
+          "number": 6,
           "name": "Saturday Night",
           "startTime": "2026-12-12T18:00:00-06:00",
           "endTime": "2026-12-13T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 31,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 2
-          },
-          "windSpeed": "5 to 10 mph",
-          "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 31. North wind 5 to 10 mph."
-        },
-        {
-          "number": 8,
-          "name": "Sunday",
-          "startTime": "2026-12-13T06:00:00-06:00",
-          "endTime": "2026-12-13T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 46,
+          "temperature": 35,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 15
           },
-          "windSpeed": "5 to 10 mph",
+          "windSpeed": "5 mph",
           "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/day/sct/rain_showers,20?size=medium",
-          "shortForecast": "Mostly Sunny then Slight Chance Rain Showers",
-          "detailedForecast": "A slight chance of rain showers after noon. Mostly sunny, with a high near 46. North wind 5 to 10 mph. Chance of precipitation is 20%."
+          "icon": "https://api.weather.gov/icons/land/night/rain_showers,20/sct?size=medium",
+          "shortForecast": "Slight Chance Rain Showers then Partly Cloudy",
+          "detailedForecast": "A slight chance of rain showers before midnight. Partly cloudy, with a low around 35. North wind around 5 mph. Chance of precipitation is 20%."
         },
         {
-          "number": 9,
+          "number": 7,
+          "name": "Sunday",
+          "startTime": "2026-12-13T06:00:00-06:00",
+          "endTime": "2026-12-13T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 45,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 39
+          },
+          "windSpeed": "10 to 15 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium",
+          "shortForecast": "Partly Sunny then Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers after noon. Partly sunny, with a high near 45. North wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%."
+        },
+        {
+          "number": 8,
           "name": "Sunday Night",
           "startTime": "2026-12-13T18:00:00-06:00",
           "endTime": "2026-12-14T06:00:00-06:00",
@@ -200,59 +181,59 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 14
+            "value": 38
           },
-          "windSpeed": "0 mph",
-          "windDirection": "",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 24. North wind around 0 mph."
+          "windSpeed": "0 to 15 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,20?size=medium",
+          "shortForecast": "Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers. Mostly cloudy, with a low around 24. North wind 0 to 15 mph, with gusts as high as 20 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
         },
         {
-          "number": 10,
+          "number": 9,
           "name": "Monday",
           "startTime": "2026-12-14T06:00:00-06:00",
           "endTime": "2026-12-14T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 49,
+          "temperature": 47,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 2
+            "value": 10
           },
           "windSpeed": "0 to 5 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 49. West wind 0 to 5 mph."
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "shortForecast": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny, with a high near 47. Northwest wind 0 to 5 mph."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Monday Night",
           "startTime": "2026-12-14T18:00:00-06:00",
           "endTime": "2026-12-15T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 26,
+          "temperature": 25,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
-          "windSpeed": "0 mph",
-          "windDirection": "",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 26. West wind around 0 mph."
+          "windSpeed": "0 to 5 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 25. West wind 0 to 5 mph."
         },
         {
-          "number": 12,
+          "number": 11,
           "name": "Tuesday",
           "startTime": "2026-12-15T06:00:00-06:00",
           "endTime": "2026-12-15T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 49,
+          "temperature": 51,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
@@ -263,48 +244,67 @@
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 49. West wind 0 to 5 mph."
+          "detailedForecast": "Sunny, with a high near 51. West wind 0 to 5 mph."
         },
         {
-          "number": 13,
+          "number": 12,
           "name": "Tuesday Night",
           "startTime": "2026-12-15T18:00:00-06:00",
           "endTime": "2026-12-16T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 26,
+          "temperature": 32,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "0 mph",
-          "windDirection": "",
+          "windSpeed": "0 to 5 mph",
+          "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 26. South wind around 0 mph."
+          "detailedForecast": "Mostly clear, with a low around 32. South wind 0 to 5 mph."
         },
         {
-          "number": 14,
+          "number": 13,
           "name": "Wednesday",
           "startTime": "2026-12-16T06:00:00-06:00",
           "endTime": "2026-12-16T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 52,
+          "temperature": 55,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "0 to 10 mph",
+          "windSpeed": "5 to 10 mph",
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 52. Southwest wind 0 to 10 mph."
+          "detailedForecast": "Sunny, with a high near 55. Southwest wind 5 to 10 mph."
+        },
+        {
+          "number": 14,
+          "name": "Wednesday Night",
+          "startTime": "2026-12-16T18:00:00-06:00",
+          "endTime": "2026-12-17T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 29,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 1
+          },
+          "windSpeed": "0 to 5 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 29. Northwest wind 0 to 5 mph."
         }
       ],
-      "updated": "2026-12-10T04:15:34.616783+00:00",
+      "updated": "2026-12-10T19:53:01.072859+00:00",
       "stale": false
     },
     "tulsa, ok": {
@@ -315,10 +315,10 @@
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-09T22:00:00-06:00",
-        "endTime": "2026-12-09T23:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 46,
+        "startTime": "2026-12-10T13:00:00-06:00",
+        "endTime": "2026-12-10T14:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 53,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
@@ -327,42 +327,23 @@
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 1.1111111111111112
+          "value": -0.5555555555555556
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 63
+          "value": 43
         },
         "windSpeed": "10 mph",
-        "windDirection": "W",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-        "shortForecast": "Mostly Clear",
+        "windDirection": "NW",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
         "detailedForecast": ""
       },
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-09T22:00:00-06:00",
-          "endTime": "2026-12-10T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 41,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "10 to 15 mph",
-          "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 41. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
-        },
-        {
-          "number": 2,
-          "name": "Thursday",
-          "startTime": "2026-12-10T06:00:00-06:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-10T13:00:00-06:00",
           "endTime": "2026-12-10T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 55,
@@ -372,19 +353,19 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "5 to 15 mph",
+          "windSpeed": "5 to 10 mph",
           "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 55. Northwest wind 5 to 15 mph, with gusts as high as 25 mph."
+          "detailedForecast": "Sunny, with a high near 55. Northwest wind 5 to 10 mph, with gusts as high as 25 mph."
         },
         {
-          "number": 3,
-          "name": "Thursday Night",
+          "number": 2,
+          "name": "Tonight",
           "startTime": "2026-12-10T18:00:00-06:00",
           "endTime": "2026-12-11T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 36,
+          "temperature": 39,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
@@ -395,10 +376,10 @@
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 36. Southwest wind around 5 mph."
+          "detailedForecast": "Clear, with a low around 39. Southwest wind around 5 mph."
         },
         {
-          "number": 4,
+          "number": 3,
           "name": "Friday",
           "startTime": "2026-12-11T06:00:00-06:00",
           "endTime": "2026-12-11T18:00:00-06:00",
@@ -417,64 +398,367 @@
           "detailedForecast": "Sunny, with a high near 63. South wind 5 to 15 mph, with gusts as high as 35 mph."
         },
         {
-          "number": 5,
+          "number": 4,
           "name": "Friday Night",
           "startTime": "2026-12-11T18:00:00-06:00",
           "endTime": "2026-12-12T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 48,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 1
-          },
-          "windSpeed": "15 to 20 mph",
-          "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 48. South wind 15 to 20 mph, with gusts as high as 30 mph."
-        },
-        {
-          "number": 6,
-          "name": "Saturday",
-          "startTime": "2026-12-12T06:00:00-06:00",
-          "endTime": "2026-12-12T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 61,
+          "temperature": 51,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "10 to 20 mph",
-          "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 61, with temperatures falling to around 53 in the afternoon. Southwest wind 10 to 20 mph, with gusts as high as 35 mph."
+          "windSpeed": "15 to 25 mph",
+          "windDirection": "S",
+          "icon": "https://api.weather.gov/icons/land/night/wind_skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 51. South wind 15 to 25 mph, with gusts as high as 35 mph."
         },
         {
-          "number": 7,
+          "number": 5,
+          "name": "Saturday",
+          "startTime": "2026-12-12T06:00:00-06:00",
+          "endTime": "2026-12-12T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 62,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 10
+          },
+          "windSpeed": "10 to 20 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "shortForecast": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny. High near 62, with temperatures falling to around 54 in the afternoon. West wind 10 to 20 mph, with gusts as high as 35 mph."
+        },
+        {
+          "number": 6,
           "name": "Saturday Night",
           "startTime": "2026-12-12T18:00:00-06:00",
           "endTime": "2026-12-13T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 32,
+          "temperature": 35,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 3
+          },
+          "windSpeed": "10 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 35. North wind around 10 mph."
+        },
+        {
+          "number": 7,
+          "name": "Sunday",
+          "startTime": "2026-12-13T06:00:00-06:00",
+          "endTime": "2026-12-13T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 44,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 32
+          },
+          "windSpeed": "10 to 15 mph",
+          "windDirection": "NE",
+          "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium",
+          "shortForecast": "Partly Sunny then Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers after noon. Partly sunny, with a high near 44. Northeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 30%."
+        },
+        {
+          "number": 8,
+          "name": "Sunday Night",
+          "startTime": "2026-12-13T18:00:00-06:00",
+          "endTime": "2026-12-14T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 25,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 37
+          },
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,20?size=medium",
+          "shortForecast": "Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers. Mostly cloudy, with a low around 25. North wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
+        },
+        {
+          "number": 9,
+          "name": "Monday",
+          "startTime": "2026-12-14T06:00:00-06:00",
+          "endTime": "2026-12-14T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 46,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 9
+          },
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "shortForecast": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny, with a high near 46. Northwest wind 5 to 10 mph."
+        },
+        {
+          "number": 10,
+          "name": "Monday Night",
+          "startTime": "2026-12-14T18:00:00-06:00",
+          "endTime": "2026-12-15T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 27,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 1
           },
+          "windSpeed": "5 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 27. West wind around 5 mph."
+        },
+        {
+          "number": 11,
+          "name": "Tuesday",
+          "startTime": "2026-12-15T06:00:00-06:00",
+          "endTime": "2026-12-15T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 49,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 49. West wind 5 to 10 mph."
+        },
+        {
+          "number": 12,
+          "name": "Tuesday Night",
+          "startTime": "2026-12-15T18:00:00-06:00",
+          "endTime": "2026-12-16T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 34,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 mph",
+          "windDirection": "SW",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 34. Southwest wind around 5 mph."
+        },
+        {
+          "number": 13,
+          "name": "Wednesday",
+          "startTime": "2026-12-16T06:00:00-06:00",
+          "endTime": "2026-12-16T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 53,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 2
+          },
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 53. West wind 5 to 10 mph, with gusts as high as 20 mph."
+        },
+        {
+          "number": 14,
+          "name": "Wednesday Night",
+          "startTime": "2026-12-16T18:00:00-06:00",
+          "endTime": "2026-12-17T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 30,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 30. Northwest wind around 5 mph."
+        }
+      ],
+      "updated": "2026-12-10T19:53:01.072859+00:00",
+      "stale": false
+    },
+    "bixby, ok": {
+      "name": "Bixby",
+      "state": "OK",
+      "latitude": 35.942,
+      "longitude": -95.8833,
+      "current": {
+        "number": 1,
+        "name": "",
+        "startTime": "2026-12-10T13:00:00-06:00",
+        "endTime": "2026-12-10T14:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 54,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 0
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 0.5555555555555556
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 45
+        },
+        "windSpeed": "15 mph",
+        "windDirection": "NW",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
+        "detailedForecast": ""
+      },
+      "periods": [
+        {
+          "number": 1,
+          "name": "This Afternoon",
+          "startTime": "2026-12-10T13:00:00-06:00",
+          "endTime": "2026-12-10T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 55,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 to 15 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 55. Northwest wind 5 to 15 mph, with gusts as high as 25 mph."
+        },
+        {
+          "number": 2,
+          "name": "Tonight",
+          "startTime": "2026-12-10T18:00:00-06:00",
+          "endTime": "2026-12-11T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 38,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "0 to 5 mph",
+          "windDirection": "SW",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 38. Southwest wind 0 to 5 mph."
+        },
+        {
+          "number": 3,
+          "name": "Friday",
+          "startTime": "2026-12-11T06:00:00-06:00",
+          "endTime": "2026-12-11T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 64,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 to 20 mph",
+          "windDirection": "S",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 64. South wind 5 to 20 mph, with gusts as high as 35 mph."
+        },
+        {
+          "number": 4,
+          "name": "Friday Night",
+          "startTime": "2026-12-11T18:00:00-06:00",
+          "endTime": "2026-12-12T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 50,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "15 to 20 mph",
+          "windDirection": "S",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 50. South wind 15 to 20 mph, with gusts as high as 35 mph."
+        },
+        {
+          "number": 5,
+          "name": "Saturday",
+          "startTime": "2026-12-12T06:00:00-06:00",
+          "endTime": "2026-12-12T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 64,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 11
+          },
+          "windSpeed": "10 to 25 mph",
+          "windDirection": "SW",
+          "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny. High near 64, with temperatures falling to around 58 in the afternoon. Southwest wind 10 to 25 mph, with gusts as high as 35 mph."
+        },
+        {
+          "number": 6,
+          "name": "Saturday Night",
+          "startTime": "2026-12-12T18:00:00-06:00",
+          "endTime": "2026-12-13T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 36,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 12
+          },
           "windSpeed": "5 to 10 mph",
           "windDirection": "N",
           "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 32. North wind 5 to 10 mph."
+          "detailedForecast": "Partly cloudy, with a low around 36. North wind 5 to 10 mph."
         },
         {
-          "number": 8,
+          "number": 7,
           "name": "Sunday",
           "startTime": "2026-12-13T06:00:00-06:00",
           "endTime": "2026-12-13T18:00:00-06:00",
@@ -484,54 +768,54 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 11
+            "value": 36
           },
-          "windSpeed": "5 mph",
+          "windSpeed": "10 to 15 mph",
           "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-          "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny, with a high near 45. North wind around 5 mph."
+          "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium",
+          "shortForecast": "Partly Sunny then Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers after noon. Partly sunny, with a high near 45. North wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%."
         },
         {
-          "number": 9,
+          "number": 8,
           "name": "Sunday Night",
           "startTime": "2026-12-13T18:00:00-06:00",
           "endTime": "2026-12-14T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 26,
+          "temperature": 25,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 14
+            "value": 39
           },
-          "windSpeed": "0 to 5 mph",
+          "windSpeed": "5 to 15 mph",
           "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 26. North wind 0 to 5 mph."
+          "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,20?size=medium",
+          "shortForecast": "Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers. Mostly cloudy, with a low around 25. North wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
         },
         {
-          "number": 10,
+          "number": 9,
           "name": "Monday",
           "startTime": "2026-12-14T06:00:00-06:00",
           "endTime": "2026-12-14T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 47,
+          "temperature": 46,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 1
+            "value": 10
           },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 47. West wind 0 to 5 mph."
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+          "shortForecast": "Mostly Sunny",
+          "detailedForecast": "Mostly sunny, with a high near 46. Northwest wind 5 to 10 mph."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Monday Night",
           "startTime": "2026-12-14T18:00:00-06:00",
           "endTime": "2026-12-15T06:00:00-06:00",
@@ -550,12 +834,12 @@
           "detailedForecast": "Mostly clear, with a low around 27. West wind 0 to 5 mph."
         },
         {
-          "number": 12,
+          "number": 11,
           "name": "Tuesday",
           "startTime": "2026-12-15T06:00:00-06:00",
           "endTime": "2026-12-15T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 48,
+          "temperature": 51,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
@@ -566,15 +850,15 @@
           "windDirection": "W",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 48. West wind 5 to 10 mph."
+          "detailedForecast": "Sunny, with a high near 51. West wind 5 to 10 mph."
         },
         {
-          "number": 13,
+          "number": 12,
           "name": "Tuesday Night",
           "startTime": "2026-12-15T18:00:00-06:00",
           "endTime": "2026-12-16T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 27,
+          "temperature": 34,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
@@ -585,43 +869,62 @@
           "windDirection": "S",
           "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
           "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 27. South wind around 5 mph."
+          "detailedForecast": "Mostly clear, with a low around 34. South wind around 5 mph."
         },
         {
-          "number": 14,
+          "number": 13,
           "name": "Wednesday",
           "startTime": "2026-12-16T06:00:00-06:00",
           "endTime": "2026-12-16T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 50,
+          "temperature": 54,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 1
+            "value": 2
           },
           "windSpeed": "5 to 10 mph",
           "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 50. Southwest wind 5 to 10 mph, with gusts as high as 20 mph."
+          "detailedForecast": "Sunny, with a high near 54. Southwest wind 5 to 10 mph."
+        },
+        {
+          "number": 14,
+          "name": "Wednesday Night",
+          "startTime": "2026-12-16T18:00:00-06:00",
+          "endTime": "2026-12-17T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 30,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "0 to 5 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 30. Northwest wind 0 to 5 mph."
         }
       ],
-      "updated": "2026-12-10T04:15:34.616783+00:00",
+      "updated": "2026-12-10T19:53:01.072859+00:00",
       "stale": false
     },
-    "bixby, ok": {
-      "name": "Bixby",
+    "stillwater, ok": {
+      "name": "Stillwater",
       "state": "OK",
-      "latitude": 35.942,
-      "longitude": -95.8833,
+      "latitude": 36.1156,
+      "longitude": -97.0584,
       "current": {
         "number": 1,
         "name": "",
-        "startTime": "2026-12-09T22:00:00-06:00",
-        "endTime": "2026-12-09T23:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 45,
+        "startTime": "2026-12-10T13:00:00-06:00",
+        "endTime": "2026-12-10T14:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 55,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
@@ -634,341 +937,19 @@
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 65
+          "value": 45
         },
-        "windSpeed": "5 mph",
-        "windDirection": "W",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
-        "shortForecast": "Clear",
-        "detailedForecast": ""
-      },
-      "periods": [
-        {
-          "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-09T22:00:00-06:00",
-          "endTime": "2026-12-10T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 40,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 to 15 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 40. West wind 5 to 15 mph, with gusts as high as 20 mph."
-        },
-        {
-          "number": 2,
-          "name": "Thursday",
-          "startTime": "2026-12-10T06:00:00-06:00",
-          "endTime": "2026-12-10T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 55,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 to 15 mph",
-          "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 55. Northwest wind 5 to 15 mph, with gusts as high as 25 mph."
-        },
-        {
-          "number": 3,
-          "name": "Thursday Night",
-          "startTime": "2026-12-10T18:00:00-06:00",
-          "endTime": "2026-12-11T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 36,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-          "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 36. Southwest wind 0 to 5 mph."
-        },
-        {
-          "number": 4,
-          "name": "Friday",
-          "startTime": "2026-12-11T06:00:00-06:00",
-          "endTime": "2026-12-11T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 63,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 to 20 mph",
-          "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 63. South wind 5 to 20 mph, with gusts as high as 30 mph."
-        },
-        {
-          "number": 5,
-          "name": "Friday Night",
-          "startTime": "2026-12-11T18:00:00-06:00",
-          "endTime": "2026-12-12T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 48,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 5
-          },
-          "windSpeed": "15 to 20 mph",
-          "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 48. South wind 15 to 20 mph, with gusts as high as 30 mph."
-        },
-        {
-          "number": 6,
-          "name": "Saturday",
-          "startTime": "2026-12-12T06:00:00-06:00",
-          "endTime": "2026-12-12T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 63,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "10 to 20 mph",
-          "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-          "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny. High near 63, with temperatures falling to around 54 in the afternoon. Southwest wind 10 to 20 mph, with gusts as high as 35 mph."
-        },
-        {
-          "number": 7,
-          "name": "Saturday Night",
-          "startTime": "2026-12-12T18:00:00-06:00",
-          "endTime": "2026-12-13T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 32,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 2
-          },
-          "windSpeed": "5 to 10 mph",
-          "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 32. North wind 5 to 10 mph."
-        },
-        {
-          "number": 8,
-          "name": "Sunday",
-          "startTime": "2026-12-13T06:00:00-06:00",
-          "endTime": "2026-12-13T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 46,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 12
-          },
-          "windSpeed": "5 to 10 mph",
-          "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 46. North wind 5 to 10 mph."
-        },
-        {
-          "number": 9,
-          "name": "Sunday Night",
-          "startTime": "2026-12-13T18:00:00-06:00",
-          "endTime": "2026-12-14T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 26,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 14
-          },
-          "windSpeed": "0 mph",
-          "windDirection": "",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 26. North wind around 0 mph."
-        },
-        {
-          "number": 10,
-          "name": "Monday",
-          "startTime": "2026-12-14T06:00:00-06:00",
-          "endTime": "2026-12-14T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 48,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 2
-          },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 48. West wind 0 to 5 mph."
-        },
-        {
-          "number": 11,
-          "name": "Monday Night",
-          "startTime": "2026-12-14T18:00:00-06:00",
-          "endTime": "2026-12-15T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 27,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 1
-          },
-          "windSpeed": "0 mph",
-          "windDirection": "",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 27. West wind around 0 mph."
-        },
-        {
-          "number": 12,
-          "name": "Tuesday",
-          "startTime": "2026-12-15T06:00:00-06:00",
-          "endTime": "2026-12-15T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 48,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 48. West wind 0 to 5 mph."
-        },
-        {
-          "number": 13,
-          "name": "Tuesday Night",
-          "startTime": "2026-12-15T18:00:00-06:00",
-          "endTime": "2026-12-16T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 27,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "0 to 5 mph",
-          "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 27. South wind 0 to 5 mph."
-        },
-        {
-          "number": 14,
-          "name": "Wednesday",
-          "startTime": "2026-12-16T06:00:00-06:00",
-          "endTime": "2026-12-16T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 51,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 1
-          },
-          "windSpeed": "5 to 10 mph",
-          "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 51. Southwest wind 5 to 10 mph."
-        }
-      ],
-      "updated": "2026-12-10T04:15:34.616783+00:00",
-      "stale": false
-    },
-    "stillwater, ok": {
-      "name": "Stillwater",
-      "state": "OK",
-      "latitude": 36.1156,
-      "longitude": -97.0584,
-      "current": {
-        "number": 1,
-        "name": "",
-        "startTime": "2026-12-09T22:00:00-06:00",
-        "endTime": "2026-12-09T23:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 0
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 0.5555555555555556
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 67
-        },
-        "windSpeed": "9 mph",
+        "windSpeed": "10 mph",
         "windDirection": "WNW",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
-        "shortForecast": "Clear",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
         "detailedForecast": ""
       },
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-09T22:00:00-06:00",
-          "endTime": "2026-12-10T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 37,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "9 to 13 mph",
-          "windDirection": "WNW",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-          "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 37. West northwest wind 9 to 13 mph, with gusts as high as 20 mph."
-        },
-        {
-          "number": 2,
-          "name": "Thursday",
-          "startTime": "2026-12-10T06:00:00-06:00",
+          "name": "This Afternoon",
+          "startTime": "2026-12-10T13:00:00-06:00",
           "endTime": "2026-12-10T18:00:00-06:00",
           "isDaytime": true,
           "temperature": 57,
@@ -978,318 +959,15 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "3 to 12 mph",
+          "windSpeed": "3 to 10 mph",
           "windDirection": "WNW",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 57, with temperatures falling to around 52 in the afternoon. West northwest wind 3 to 12 mph."
-        },
-        {
-          "number": 3,
-          "name": "Thursday Night",
-          "startTime": "2026-12-10T18:00:00-06:00",
-          "endTime": "2026-12-11T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 36,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 mph",
-          "windDirection": "SW",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-          "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 36. Southwest wind around 5 mph."
-        },
-        {
-          "number": 4,
-          "name": "Friday",
-          "startTime": "2026-12-11T06:00:00-06:00",
-          "endTime": "2026-12-11T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 63,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "6 to 17 mph",
-          "windDirection": "SSW",
-          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 63. South southwest wind 6 to 17 mph, with gusts as high as 26 mph."
-        },
-        {
-          "number": 5,
-          "name": "Friday Night",
-          "startTime": "2026-12-11T18:00:00-06:00",
-          "endTime": "2026-12-12T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 47,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "15 to 20 mph",
-          "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-          "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 47. South wind 15 to 20 mph, with gusts as high as 30 mph."
-        },
-        {
-          "number": 6,
-          "name": "Saturday",
-          "startTime": "2026-12-12T06:00:00-06:00",
-          "endTime": "2026-12-12T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 58,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "10 to 20 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 58."
-        },
-        {
-          "number": 7,
-          "name": "Saturday Night",
-          "startTime": "2026-12-12T18:00:00-06:00",
-          "endTime": "2026-12-13T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 30,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "2 to 8 mph",
-          "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 30."
-        },
-        {
-          "number": 8,
-          "name": "Sunday",
-          "startTime": "2026-12-13T06:00:00-06:00",
-          "endTime": "2026-12-13T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 46,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 9
-          },
-          "windSpeed": "5 mph",
-          "windDirection": "NNE",
-          "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-          "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny, with a high near 46."
-        },
-        {
-          "number": 9,
-          "name": "Sunday Night",
-          "startTime": "2026-12-13T18:00:00-06:00",
-          "endTime": "2026-12-14T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 24,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 6
-          },
-          "windSpeed": "2 mph",
-          "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 24."
-        },
-        {
-          "number": 10,
-          "name": "Monday",
-          "startTime": "2026-12-14T06:00:00-06:00",
-          "endTime": "2026-12-14T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 49,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 1
-          },
-          "windSpeed": "2 to 6 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 49."
-        },
-        {
-          "number": 11,
-          "name": "Monday Night",
-          "startTime": "2026-12-14T18:00:00-06:00",
-          "endTime": "2026-12-15T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 26,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "3 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 26."
-        },
-        {
-          "number": 12,
-          "name": "Tuesday",
-          "startTime": "2026-12-15T06:00:00-06:00",
-          "endTime": "2026-12-15T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 49,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "3 to 7 mph",
-          "windDirection": "WSW",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 49."
-        },
-        {
-          "number": 13,
-          "name": "Tuesday Night",
-          "startTime": "2026-12-15T18:00:00-06:00",
-          "endTime": "2026-12-16T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 27,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 mph",
-          "windDirection": "SSW",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 27."
-        },
-        {
-          "number": 14,
-          "name": "Wednesday",
-          "startTime": "2026-12-16T06:00:00-06:00",
-          "endTime": "2026-12-16T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 52,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 to 9 mph",
-          "windDirection": "WSW",
-          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 52."
-        }
-      ],
-      "updated": "2026-12-10T04:15:34.616783+00:00",
-      "stale": false
-    },
-    "oklahoma city, ok": {
-      "name": "Oklahoma City",
-      "state": "OK",
-      "latitude": 35.4676,
-      "longitude": -97.5164,
-      "current": {
-        "number": 1,
-        "name": "",
-        "startTime": "2026-12-09T22:00:00-06:00",
-        "endTime": "2026-12-09T23:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 46,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 0
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": -0.5555555555555556
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 56
-        },
-        "windSpeed": "10 mph",
-        "windDirection": "WNW",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
-        "shortForecast": "Clear",
-        "detailedForecast": ""
-      },
-      "periods": [
-        {
-          "number": 1,
-          "name": "Tonight",
-          "startTime": "2026-12-09T18:00:00-06:00",
-          "endTime": "2026-12-10T06:00:00-06:00",
-          "isDaytime": false,
-          "temperature": 37,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "7 to 14 mph",
-          "windDirection": "WNW",
-          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-          "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 37. West northwest wind 7 to 14 mph, with gusts as high as 21 mph."
+          "detailedForecast": "Sunny. High near 57, with temperatures falling to around 53 in the afternoon. West northwest wind 3 to 10 mph, with gusts as high as 18 mph."
         },
         {
           "number": 2,
-          "name": "Thursday",
-          "startTime": "2026-12-10T06:00:00-06:00",
-          "endTime": "2026-12-10T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 56,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "5 to 12 mph",
-          "windDirection": "WNW",
-          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 56. West northwest wind 5 to 12 mph."
-        },
-        {
-          "number": 3,
-          "name": "Thursday Night",
+          "name": "Tonight",
           "startTime": "2026-12-10T18:00:00-06:00",
           "endTime": "2026-12-11T06:00:00-06:00",
           "isDaytime": false,
@@ -1300,52 +978,52 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "5 to 9 mph",
+          "windSpeed": "6 mph",
           "windDirection": "SW",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 39. Southwest wind 5 to 9 mph."
+          "detailedForecast": "Clear, with a low around 39. Southwest wind around 6 mph."
         },
         {
-          "number": 4,
+          "number": 3,
           "name": "Friday",
           "startTime": "2026-12-11T06:00:00-06:00",
           "endTime": "2026-12-11T18:00:00-06:00",
           "isDaytime": true,
-          "temperature": 62,
+          "temperature": 63,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "10 to 20 mph",
+          "windSpeed": "6 to 18 mph",
           "windDirection": "SSW",
           "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 62. South southwest wind 10 to 20 mph, with gusts as high as 30 mph."
+          "detailedForecast": "Sunny, with a high near 63. South southwest wind 6 to 18 mph, with gusts as high as 30 mph."
         },
         {
-          "number": 5,
+          "number": 4,
           "name": "Friday Night",
           "startTime": "2026-12-11T18:00:00-06:00",
           "endTime": "2026-12-12T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 47,
+          "temperature": 48,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "22 mph",
+          "windSpeed": "14 to 20 mph",
           "windDirection": "S",
-          "icon": "https://api.weather.gov/icons/land/night/wind_skc?size=medium",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "shortForecast": "Clear",
-          "detailedForecast": "Clear, with a low around 47. South wind around 22 mph, with gusts as high as 33 mph."
+          "detailedForecast": "Clear, with a low around 48. South wind 14 to 20 mph, with gusts as high as 30 mph."
         },
         {
-          "number": 6,
+          "number": 5,
           "name": "Saturday",
           "startTime": "2026-12-12T06:00:00-06:00",
           "endTime": "2026-12-12T18:00:00-06:00",
@@ -1357,33 +1035,33 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "12 to 22 mph",
+          "windSpeed": "9 to 20 mph",
           "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 58."
+          "detailedForecast": "Sunny, with a high near 58. West wind 9 to 20 mph, with gusts as high as 31 mph."
         },
         {
-          "number": 7,
+          "number": 6,
           "name": "Saturday Night",
           "startTime": "2026-12-12T18:00:00-06:00",
           "endTime": "2026-12-13T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 31,
+          "temperature": 33,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "7 to 10 mph",
+          "windSpeed": "7 mph",
           "windDirection": "N",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 31."
+          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 33."
         },
         {
-          "number": 8,
+          "number": 7,
           "name": "Sunday",
           "startTime": "2026-12-13T06:00:00-06:00",
           "endTime": "2026-12-13T18:00:00-06:00",
@@ -1393,35 +1071,35 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 12
+            "value": 27
           },
-          "windSpeed": "8 mph",
+          "windSpeed": "7 to 14 mph",
           "windDirection": "NNE",
-          "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 44."
+          "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium",
+          "shortForecast": "Mostly Cloudy then Chance Snow Showers",
+          "detailedForecast": "A chance of snow showers after noon. Mostly cloudy, with a high near 44. Chance of precipitation is 30%."
         },
         {
-          "number": 9,
+          "number": 8,
           "name": "Sunday Night",
           "startTime": "2026-12-13T18:00:00-06:00",
           "endTime": "2026-12-14T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 26,
+          "temperature": 23,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 6
+            "value": 22
           },
-          "windSpeed": "5 mph",
-          "windDirection": "NW",
-          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 26."
+          "windSpeed": "2 to 7 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium",
+          "shortForecast": "Slight Chance Snow Showers then Mostly Cloudy",
+          "detailedForecast": "A slight chance of snow showers before midnight. Mostly cloudy, with a low around 23. Chance of precipitation is 20%. Little or no snow accumulation expected."
         },
         {
-          "number": 10,
+          "number": 9,
           "name": "Monday",
           "startTime": "2026-12-14T06:00:00-06:00",
           "endTime": "2026-12-14T18:00:00-06:00",
@@ -1431,57 +1109,398 @@
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
-            "value": 1
+            "value": 7
           },
-          "windSpeed": "5 to 8 mph",
-          "windDirection": "W",
+          "windSpeed": "3 to 8 mph",
+          "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
           "detailedForecast": "Sunny, with a high near 47."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Monday Night",
           "startTime": "2026-12-14T18:00:00-06:00",
           "endTime": "2026-12-15T06:00:00-06:00",
           "isDaytime": false,
-          "temperature": 28,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 1
-          },
-          "windSpeed": "6 mph",
-          "windDirection": "W",
-          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-          "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 28."
-        },
-        {
-          "number": 12,
-          "name": "Tuesday",
-          "startTime": "2026-12-15T06:00:00-06:00",
-          "endTime": "2026-12-15T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 48,
+          "temperature": 25,
           "temperatureUnit": "F",
           "temperatureTrend": null,
           "probabilityOfPrecipitation": {
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "8 mph",
+          "windSpeed": "5 mph",
+          "windDirection": "WNW",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 25."
+        },
+        {
+          "number": 11,
+          "name": "Tuesday",
+          "startTime": "2026-12-15T06:00:00-06:00",
+          "endTime": "2026-12-15T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 52,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "3 to 8 mph",
           "windDirection": "WSW",
           "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
           "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 48."
+          "detailedForecast": "Sunny, with a high near 52."
         },
         {
-          "number": 13,
+          "number": 12,
           "name": "Tuesday Night",
           "startTime": "2026-12-15T18:00:00-06:00",
           "endTime": "2026-12-16T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 33,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 mph",
+          "windDirection": "SW",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 33."
+        },
+        {
+          "number": 13,
+          "name": "Wednesday",
+          "startTime": "2026-12-16T06:00:00-06:00",
+          "endTime": "2026-12-16T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 54,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 to 12 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 54."
+        },
+        {
+          "number": 14,
+          "name": "Wednesday Night",
+          "startTime": "2026-12-16T18:00:00-06:00",
+          "endTime": "2026-12-17T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 28,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 mph",
+          "windDirection": "NW",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 28."
+        }
+      ],
+      "updated": "2026-12-10T19:53:01.072859+00:00",
+      "stale": false
+    },
+    "oklahoma city, ok": {
+      "name": "Oklahoma City",
+      "state": "OK",
+      "latitude": 35.4676,
+      "longitude": -97.5164,
+      "current": {
+        "number": 1,
+        "name": "",
+        "startTime": "2026-12-10T13:00:00-06:00",
+        "endTime": "2026-12-10T14:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 54,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 0
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 0
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 43
+        },
+        "windSpeed": "10 mph",
+        "windDirection": "WNW",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+        "shortForecast": "Sunny",
+        "detailedForecast": ""
+      },
+      "periods": [
+        {
+          "number": 1,
+          "name": "This Afternoon",
+          "startTime": "2026-12-10T13:00:00-06:00",
+          "endTime": "2026-12-10T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 57,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "WNW",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 57. West northwest wind 5 to 10 mph, with gusts as high as 18 mph."
+        },
+        {
+          "number": 2,
+          "name": "Tonight",
+          "startTime": "2026-12-10T18:00:00-06:00",
+          "endTime": "2026-12-11T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 42,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "5 to 10 mph",
+          "windDirection": "SW",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 42. Southwest wind 5 to 10 mph."
+        },
+        {
+          "number": 3,
+          "name": "Friday",
+          "startTime": "2026-12-11T06:00:00-06:00",
+          "endTime": "2026-12-11T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 63,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "10 to 21 mph",
+          "windDirection": "SSW",
+          "icon": "https://api.weather.gov/icons/land/day/wind_skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 63. South southwest wind 10 to 21 mph, with gusts as high as 39 mph."
+        },
+        {
+          "number": 4,
+          "name": "Friday Night",
+          "startTime": "2026-12-11T18:00:00-06:00",
+          "endTime": "2026-12-12T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 49,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "22 mph",
+          "windDirection": "SSW",
+          "icon": "https://api.weather.gov/icons/land/night/wind_skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 49. South southwest wind around 22 mph, with gusts as high as 37 mph."
+        },
+        {
+          "number": 5,
+          "name": "Saturday",
+          "startTime": "2026-12-12T06:00:00-06:00",
+          "endTime": "2026-12-12T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 58,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "10 to 22 mph",
+          "windDirection": "WNW",
+          "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 58. West northwest wind 10 to 22 mph, with gusts as high as 35 mph."
+        },
+        {
+          "number": 6,
+          "name": "Saturday Night",
+          "startTime": "2026-12-12T18:00:00-06:00",
+          "endTime": "2026-12-13T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 34,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "10 mph",
+          "windDirection": "NNE",
+          "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 34."
+        },
+        {
+          "number": 7,
+          "name": "Sunday",
+          "startTime": "2026-12-13T06:00:00-06:00",
+          "endTime": "2026-12-13T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 43,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 37
+          },
+          "windSpeed": "10 to 15 mph",
+          "windDirection": "NNE",
+          "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium",
+          "shortForecast": "Partly Sunny then Chance Rain And Snow Showers",
+          "detailedForecast": "A chance of rain and snow showers after noon. Partly sunny, with a high near 43. Chance of precipitation is 40%."
+        },
+        {
+          "number": 8,
+          "name": "Sunday Night",
+          "startTime": "2026-12-13T18:00:00-06:00",
+          "endTime": "2026-12-14T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 25,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 23
+          },
+          "windSpeed": "6 to 13 mph",
+          "windDirection": "NNW",
+          "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium",
+          "shortForecast": "Slight Chance Snow Showers then Mostly Cloudy",
+          "detailedForecast": "A slight chance of snow showers before midnight. Mostly cloudy, with a low around 25. Chance of precipitation is 20%. Little or no snow accumulation expected."
+        },
+        {
+          "number": 9,
+          "name": "Monday",
+          "startTime": "2026-12-14T06:00:00-06:00",
+          "endTime": "2026-12-14T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 46,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 6
+          },
+          "windSpeed": "6 to 9 mph",
+          "windDirection": "WNW",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 46."
+        },
+        {
+          "number": 10,
+          "name": "Monday Night",
+          "startTime": "2026-12-14T18:00:00-06:00",
+          "endTime": "2026-12-15T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 27,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "6 mph",
+          "windDirection": "WNW",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": "Mostly clear, with a low around 27."
+        },
+        {
+          "number": 11,
+          "name": "Tuesday",
+          "startTime": "2026-12-15T06:00:00-06:00",
+          "endTime": "2026-12-15T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 52,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "6 to 9 mph",
+          "windDirection": "WSW",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 52."
+        },
+        {
+          "number": 12,
+          "name": "Tuesday Night",
+          "startTime": "2026-12-15T18:00:00-06:00",
+          "endTime": "2026-12-16T06:00:00-06:00",
+          "isDaytime": false,
+          "temperature": 34,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "9 mph",
+          "windDirection": "SW",
+          "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+          "shortForecast": "Clear",
+          "detailedForecast": "Clear, with a low around 34."
+        },
+        {
+          "number": 13,
+          "name": "Wednesday",
+          "startTime": "2026-12-16T06:00:00-06:00",
+          "endTime": "2026-12-16T18:00:00-06:00",
+          "isDaytime": true,
+          "temperature": 53,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "7 to 14 mph",
+          "windDirection": "W",
+          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 53."
+        },
+        {
+          "number": 14,
+          "name": "Wednesday Night",
+          "startTime": "2026-12-16T18:00:00-06:00",
+          "endTime": "2026-12-17T06:00:00-06:00",
           "isDaytime": false,
           "temperature": 29,
           "temperatureUnit": "F",
@@ -1490,33 +1509,14 @@
             "unitCode": "wmoUnit:percent",
             "value": 0
           },
-          "windSpeed": "8 mph",
-          "windDirection": "SSW",
+          "windSpeed": "6 mph",
+          "windDirection": "NW",
           "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
           "shortForecast": "Clear",
           "detailedForecast": "Clear, with a low around 29."
-        },
-        {
-          "number": 14,
-          "name": "Wednesday",
-          "startTime": "2026-12-16T06:00:00-06:00",
-          "endTime": "2026-12-16T18:00:00-06:00",
-          "isDaytime": true,
-          "temperature": 51,
-          "temperatureUnit": "F",
-          "temperatureTrend": null,
-          "probabilityOfPrecipitation": {
-            "unitCode": "wmoUnit:percent",
-            "value": 0
-          },
-          "windSpeed": "8 to 12 mph",
-          "windDirection": "WSW",
-          "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny, with a high near 51."
         }
       ],
-      "updated": "2026-12-10T04:15:34.616783+00:00",
+      "updated": "2026-12-10T19:53:01.072859+00:00",
       "stale": false
     }
   }
